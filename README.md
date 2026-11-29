@@ -1,10 +1,10 @@
 # US Data Jobs
 
-Open data roles at US employers: 99 data roles at 76 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-11-28.
+Open data roles at US employers: 100 data roles at 77 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-11-29.
 
-All 99 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
+All 100 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
 
-**By city:** New York (22) · San Francisco (27) · Seattle (2) · Boston (2) · Austin (4) · Chicago (3) · Denver (1) · Dallas (1) · Remote (9) · Elsewhere in the US (28)
+**By city:** New York (22) · San Francisco (27) · Seattle (2) · Boston (2) · Austin (5) · Chicago (3) · Denver (1) · Dallas (1) · Remote (9) · Elsewhere in the US (28)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a data role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -83,11 +83,12 @@ A bad listing? Email hello@warmada.com with the link.
 | PathAI | Staff Software Engineer, Database &amp; Data Platform | Boston, MA (Hybrid) | Nov 23 | [Apply](https://www.pathai.com/careers/8959069002?gh_jid=8959069002) · [Find the hiring manager](https://warmada.com/job/pathai-staff-software-engineer-database-and-data-platform-4b54adc3-7df4-4967-8358-780945ccdd72?utm_source=github&utm_medium=list&utm_campaign=data) |
 | Vectra | Senior Data Scientist | Boston, Massachusetts, United States | Nov 16 | [Apply](https://www.vectra.ai/about/jobs?gh_jid=8312596) · [Find the hiring manager](https://warmada.com/job/vectra-senior-data-scientist-29acba09-de18-481d-8615-f241bcdbbff7?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## Austin (4)
+## Austin (5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [SambaNova](https://warmada.com/companies/sambanova?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Nov 25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) · [Find the hiring manager](https://warmada.com/job/sambanova-machine-learning-engineer-intern-b8c21e8d-5015-4e84-aa92-d603f18c18bf?utm_source=github&utm_medium=list&utm_campaign=data) |
+| [webAI](https://warmada.com/companies/webai?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Machine Learning Engineer | Austin, TX | Nov 25 | [Apply](https://jobs.ashbyhq.com/webAI/f7ea6aec-c1ef-419c-a92b-f2187b5fd1b1) · [Find the hiring manager](https://warmada.com/job/webai-senior-machine-learning-engineer-f34f8165-e140-4261-91c0-e9b2f881f491?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=data) | Staff Data Engineer | Austin, TX | Nov 20 | [Apply](https://jobs.ashbyhq.com/saronic/aafcc246-a98a-4433-ab6f-2eb420368254) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-staff-data-engineer-82cf43c9-0c3a-4678-ac4c-e54e75b37fb8?utm_source=github&utm_medium=list&utm_campaign=data) |
 | Integra FEC | Junior Data Scientist | Austin, Texas | Nov 18 | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008) · [Find the hiring manager](https://warmada.com/job/integra-fec-junior-data-scientist-1504fe70-669f-4cb8-bb79-6f6b3e9e76ca?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Data Scientist | Austin, TX | Nov 17 | [Apply](https://jobs.ashbyhq.com/saronic/30960718-0070-4376-9563-db0b4d7a3f75) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-senior-data-scientist-ac81fb1d-6128-456a-b793-eb2c2bb81f81?utm_source=github&utm_medium=list&utm_campaign=data) |
