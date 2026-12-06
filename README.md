@@ -1,19 +1,21 @@
 # US Data Jobs
 
-Open data roles at US employers: 106 data roles at 72 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-12-05.
+Open data roles at US employers: 102 data roles at 73 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-12-06.
 
-All 106 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
+All 102 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
 
-**By city:** New York (16) · San Francisco (23) · Seattle (3) · Boston (1) · Austin (2) · Chicago (1) · Los Angeles (2) · Denver (2) · Washington, DC (1) · Atlanta (1) · Dallas (1) · Remote (17) · Elsewhere in the US (36)
+**By city:** New York (18) · San Francisco (17) · Seattle (3) · Boston (1) · Austin (2) · Chicago (1) · Los Angeles (2) · Denver (2) · Washington, DC (1) · Atlanta (1) · Dallas (1) · Remote (17) · Elsewhere in the US (36)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a data role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (16)
+## New York (18)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Seven Research](https://warmada.com/companies/seven-research?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer - Summer Intern | New York | Dec 5 | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) · [Find the hiring manager](https://warmada.com/job/seven-research-machine-learning-engineer-summer-intern-f5e33ce1-56e1-4d9f-8b6b-fb49f2923a30?utm_source=github&utm_medium=list&utm_campaign=data) |
+| [Seven Research](https://warmada.com/companies/seven-research?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer | New York | Dec 5 | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008) · [Find the hiring manager](https://warmada.com/job/seven-research-machine-learning-engineer-e8ab1b5f-55fc-49e0-9e6b-296e8f0d869f?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Ro](https://warmada.com/companies/ro?utm_source=github&utm_medium=list&utm_campaign=data) | Growth Analytics Manager | New York, NY | Dec 4 | [Apply](https://jobs.lever.co/ro/fffb8ccd-bdca-4013-ac65-de9042a2af2a) · [Find the hiring manager](https://warmada.com/job/ro-growth-analytics-manager-73a65839-49f6-4ea3-836e-1b36ca5df9d8?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Peloton](https://warmada.com/companies/peloton?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist | New York, New York | Dec 4 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013) · [Find the hiring manager](https://warmada.com/job/peloton-data-scientist-d4f3af46-28f2-46a7-b464-39da2c8a0dbc?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Ro](https://warmada.com/companies/ro?utm_source=github&utm_medium=list&utm_campaign=data) | Staff Data Analyst, Care Quality Analytics | New York, NY | Dec 3 | [Apply](https://jobs.lever.co/ro/7797777e-8788-494e-b89f-a00404d44517) · [Find the hiring manager](https://warmada.com/job/ro-staff-data-analyst-care-quality-analytics-9486cb01-ba80-4243-ab68-1d496f201dc4?utm_source=github&utm_medium=list&utm_campaign=data) |
@@ -31,7 +33,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Duolingo](https://warmada.com/companies/duolingo?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Data Scientist, Forecasting | New York, NY; Pittsburgh, PA | Nov 24 | [Apply](https://careers.duolingo.com/jobs/8960882002?gh_jid=8960882002) · [Find the hiring manager](https://warmada.com/job/duolingo-senior-data-scientist-forecasting-3312da34-2e3b-494b-a070-a01b893e93e5?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [AssemblyAI](https://warmada.com/companies/assemblyai?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Analytics Engineer, AI &amp; Agents | New York City / San Francisco | Nov 24 | [Apply](https://job-boards.greenhouse.io/assemblyai/jobs/4758154005) · [Find the hiring manager](https://warmada.com/job/assemblyai-senior-analytics-engineer-ai-and-agents-981a0088-21fe-4e66-8bd5-313c0d380fc3?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## San Francisco (23)
+## San Francisco (17)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -52,12 +54,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Braintrust](https://warmada.com/companies/braintrust?utm_source=github&utm_medium=list&utm_campaign=data) | Analytics Engineer | San Francisco | Nov 25 | [Apply](https://jobs.ashbyhq.com/Braintrust/103dc439-307b-4fa7-9c40-efd19d457653) · [Find the hiring manager](https://warmada.com/job/braintrust-analytics-engineer-4f12a1e0-af06-4957-8492-3b7568b6463e?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Twitch](https://warmada.com/companies/twitch?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist, Discovery &amp; Recommendations | San Francisco, CA | Nov 25 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8953490002) · [Find the hiring manager](https://warmada.com/job/twitch-data-scientist-discovery-and-recommendations-963cfdb2-03de-4cbb-ab3c-ef5206ef921f?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Figma](https://warmada.com/companies/figma?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist, Marketing | San Francisco, CA • New York, NY • United States | Nov 23 | [Apply](https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004) · [Find the hiring manager](https://warmada.com/job/figma-data-scientist-marketing-c3f01a5a-5f8c-42d4-afad-37917f4e2e52?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer / Research Scientist, Health | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-health-1b71b3e6-c0d2-4394-a5a8-c49b965b032f?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer / Research Scientist, Human Flourishing | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-human-flourishing-281ee75a-76f7-4b99-b77e-db112ceac152?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer / Research Scientist - Post Training, Memory | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-post-training-memory-eb13ca88-f4ec-4027-aa30-71f288375399?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer/Research Scientist- Post Training, Model Experience | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-post-training-model-experience-871d4849-0b61-4a91-a85f-4b60fb25bef4?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer/Research Scientist-Post Training, Proactivity | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-post-training-proactivity-25cda257-9081-40e3-9f16-e4661d71985e?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [OpenAI](https://warmada.com/companies/openai?utm_source=github&utm_medium=list&utm_campaign=data) | Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals) | San Francisco | Nov 22 | [Apply](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) · [Find the hiring manager](https://warmada.com/job/openai-research-engineer-research-scientist-post-training-collective-alignment-u-e50eebfa-05bc-414c-91b7-cb8eb3ac166f?utm_source=github&utm_medium=list&utm_campaign=data) |
 
 ## Seattle (3)
 
