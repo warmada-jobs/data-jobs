@@ -1,19 +1,20 @@
 # US Data Jobs
 
-Open data roles at US employers: 191 data roles at 119 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-12-13.
+Open data roles at US employers: 195 data roles at 120 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=data).** Last updated 2026-12-14.
 
-All 191 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
+All 195 are listed below. Browse the newest on [warmada.com/jobs/data](https://warmada.com/jobs/data?utm_source=github&utm_medium=list&utm_campaign=data).
 
-**By city:** New York (30) · San Francisco (46) · Seattle (1) · Boston (1) · Austin (4) · Chicago (2) · Los Angeles (2) · Denver (3) · Atlanta (3) · Houston (1) · San Diego (1) · Remote (31) · Elsewhere in the US (66)
+**By city:** New York (31) · San Francisco (47) · Seattle (1) · Boston (2) · Austin (4) · Chicago (2) · Los Angeles (2) · Denver (3) · Atlanta (3) · Houston (1) · San Diego (1) · Remote (33) · Elsewhere in the US (65)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a data role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (30)
+## New York (31)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist | New York | Dec 12 | [Apply](https://jobs.ashbyhq.com/Clera/143aaffa-0baa-4c35-a0c7-1daf9c2ebfb6) · [Find the hiring manager](https://warmada.com/job/clera-data-scientist-52e0f492-232b-4393-928e-6e8c1ebe92c8?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Imprint](https://warmada.com/companies/imprint?utm_source=github&utm_medium=list&utm_campaign=data) | Staff Data Scientist | New York City | Dec 11 | [Apply](https://jobs.ashbyhq.com/imprint/b67efdd8-e229-4721-993e-24860f556848) · [Find the hiring manager](https://warmada.com/job/imprint-staff-data-scientist-058e306c-6706-4347-9e4d-4374f12cb289?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Gusto](https://warmada.com/companies/gusto?utm_source=github&utm_medium=list&utm_campaign=data) | Revenue Data Scientist | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | Dec 11 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8039553) · [Find the hiring manager](https://warmada.com/job/gusto-revenue-data-scientist-d0a0f2aa-5ea1-4306-a13b-2e7809bb1ad3?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Optiver](https://warmada.com/companies/optiver?utm_source=github&utm_medium=list&utm_campaign=data) | Quantitative Researcher | New York, New York | Dec 11 | [Apply](https://www.optiver.com/join-us/jobs/8983668002/?gh_jid=8983668002) · [Find the hiring manager](https://warmada.com/job/optiver-quantitative-researcher-24d4940c-b972-41af-97ea-8d25f3e9e051?utm_source=github&utm_medium=list&utm_campaign=data) |
@@ -45,10 +46,11 @@ A bad listing? Email hello@warmada.com with the link.
 | Fubo | Senior Business Analyst | New York, NY | Nov 30 | [Apply](https://careers.fubo.tv/fubotv-job-openings/?gh_jid=8430649) · [Find the hiring manager](https://warmada.com/job/fubo-senior-business-analyst-abe0a412-5b4f-4d3c-8700-090cf8032ca6?utm_source=github&utm_medium=list&utm_campaign=data) |
 | Baton Corporation Ltd | Staff Data Scientist, Marketing Science ($400k - $500k salary + bonus) | New York | Nov 30 | [Apply](https://jobs.ashbyhq.com/batoncorporation/e2637e56-df2d-4b1a-84ac-85975cd32714) · [Find the hiring manager](https://warmada.com/job/baton-corporation-ltd-staff-data-scientist-marketing-science-400k-500k-salary-bo-35655702-226f-4491-9076-b551a405d4c0?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## San Francisco (46)
+## San Francisco (47)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Clera](https://warmada.com/companies/clera?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer (Mid-Level) | San Francisco | Dec 12 | [Apply](https://jobs.ashbyhq.com/Clera/aa773d67-cf31-45ee-abe2-0e9edd56df9a) · [Find the hiring manager](https://warmada.com/job/clera-machine-learning-engineer-mid-level-b9d167b3-b30c-4488-93ee-bac8b68cd057?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Salesforce](https://warmada.com/companies/salesforce?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Data Engineer, Salesforce Data Health Insights | California - San Francisco | Dec 12 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149) · [Find the hiring manager](https://warmada.com/job/salesforce-senior-data-engineer-salesforce-data-health-insights-22df7c63-ec97-4aef-9ffa-8075c0984026?utm_source=github&utm_medium=list&utm_campaign=data) |
 | Vapi | Machine Learning Engineer | San Francisco | Dec 11 | [Apply](https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1) · [Find the hiring manager](https://warmada.com/job/vapi-machine-learning-engineer-fdd51687-4e91-4d66-96a9-1f20c2300964?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Ōura](https://warmada.com/companies/oura?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Data Engineer – Supply Chain | Hybrid - San Francisco, California | Dec 11 | [Apply](https://job-boards.greenhouse.io/oura/jobs/4547314009) · [Find the hiring manager](https://warmada.com/job/oura-senior-data-engineer-supply-chain-dc0b875d-b39f-496f-9873-cb47524bcc01?utm_source=github&utm_medium=list&utm_campaign=data) |
@@ -102,11 +104,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Coupang](https://warmada.com/companies/coupang?utm_source=github&utm_medium=list&utm_campaign=data) | Sr Staff Applied Scientist - Fulfillment Optimization (GOT) | Seattle, USA | Dec 4 | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8439983) · [Find the hiring manager](https://warmada.com/job/coupang-sr-staff-applied-scientist-fulfillment-optimization-got-f19be719-1eab-40da-aa1c-206b1820142b?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## Boston (1)
+## Boston (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Suno](https://warmada.com/companies/suno?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Scientist | Boston | Dec 8 | [Apply](https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771) · [Find the hiring manager](https://warmada.com/job/suno-machine-learning-scientist-f823097d-5683-484d-83c8-083a1269ff15?utm_source=github&utm_medium=list&utm_campaign=data) |
+| [Lovable](https://warmada.com/companies/lovable?utm_source=github&utm_medium=list&utm_campaign=data) | Analytics Engineer | Boston | Dec 7 | [Apply](https://jobs.ashbyhq.com/lovable/d92292d5-a9f5-4637-9d86-77e95bf66970) · [Find the hiring manager](https://warmada.com/job/lovable-analytics-engineer-1c4c233e-8f98-464d-8fcf-6952fe720486?utm_source=github&utm_medium=list&utm_campaign=data) |
 
 ## Austin (4)
 
@@ -159,10 +162,12 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Iambic Therapeutics, Inc](https://warmada.com/companies/iambic-therapeutics-inc?utm_source=github&utm_medium=list&utm_campaign=data) | Research Scientist II/Senior, Discovery Machine Learning | San Diego HQ | Dec 12 | [Apply](https://jobs.ashbyhq.com/iambic-therapeutics/9ddc2691-8f3d-491e-ab10-3a96fe32600a) · [Find the hiring manager](https://warmada.com/job/iambic-therapeutics-inc-research-scientist-ii-senior-discovery-machine-learning-3e55318d-2b0d-4491-b287-3e8a48db3f0f?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## Remote (31)
+## Remote (33)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Twilio](https://warmada.com/companies/twilio?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer L3 | Remote - US | Dec 12 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8476926) · [Find the hiring manager](https://warmada.com/job/twilio-machine-learning-engineer-l3-599c8bb0-c020-4b84-82d3-bc26a002a63e?utm_source=github&utm_medium=list&utm_campaign=data) |
+| [Twilio](https://warmada.com/companies/twilio?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer L2 | Remote - US | Dec 12 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8476922) · [Find the hiring manager](https://warmada.com/job/twilio-machine-learning-engineer-l2-1689ea6a-e149-47ce-b858-dc3112db2244?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Reddit](https://warmada.com/companies/reddit?utm_source=github&utm_medium=list&utm_campaign=data) | Staff Machine Learning Engineer, Ads Measurement | Remote - United States | Dec 11 | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8476557) · [Find the hiring manager](https://warmada.com/job/reddit-staff-machine-learning-engineer-ads-measurement-c3f6f956-ee8e-4be4-802a-be6530747f8e?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Ōura](https://warmada.com/companies/oura?utm_source=github&utm_medium=list&utm_campaign=data) | Senior Data Engineer, Marketing | Remote - United States | Dec 10 | [Apply](https://job-boards.greenhouse.io/oura/jobs/4545932009) · [Find the hiring manager](https://warmada.com/job/oura-senior-data-engineer-marketing-e8d496c7-bcf7-4913-8df8-e1beacaaa76e?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [6sense](https://warmada.com/companies/6sense?utm_source=github&utm_medium=list&utm_campaign=data) | Staff Software Engineer - Data Platform &amp; Entity Resolution | United States, Remote | Dec 10 | [Apply](https://boards.greenhouse.io/6sense/jobs/8444302?gh_jid=8444302) · [Find the hiring manager](https://warmada.com/job/6sense-staff-software-engineer-data-platform-and-entity-resolution-bf199aad-b46d-45f1-b30f-35d4ccd8a376?utm_source=github&utm_medium=list&utm_campaign=data) |
@@ -195,7 +200,7 @@ A bad listing? Email hello@warmada.com with the link.
 | 15five | Senior Data Scientist | US, Remote | Nov 30 | [Apply](https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be) · [Find the hiring manager](https://warmada.com/job/15five-senior-data-scientist-ecd0b4f4-8330-43bd-8294-ac686f6b5605?utm_source=github&utm_medium=list&utm_campaign=data) |
 | Helius | Full Stack Engineer, Data Platform | North America | Nov 30 | [Apply](https://jobs.ashbyhq.com/helius/b021b28c-916f-4cbd-b95c-7944a95484f5) · [Find the hiring manager](https://warmada.com/job/helius-full-stack-engineer-data-platform-3ece5f99-fa00-4cef-8aae-48d38ad36ec3?utm_source=github&utm_medium=list&utm_campaign=data) |
 
-## Elsewhere in the US (66)
+## Elsewhere in the US (65)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -216,7 +221,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Endor Labs](https://warmada.com/companies/endor-labs?utm_source=github&utm_medium=list&utm_campaign=data) | Sr Data Engineer, Growth &amp; Data Ops | Palo Alto, CA | Dec 10 | [Apply](https://job-boards.greenhouse.io/endorlabs/jobs/4762342005) · [Find the hiring manager](https://warmada.com/job/endor-labs-sr-data-engineer-growth-and-data-ops-21984763-5098-4191-b1c4-b7e3d2be8e8d?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [FanDuel](https://warmada.com/companies/fanduel?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist (All Levels) | Jersey City, New Jersey, United States | Dec 10 | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8471896) · [Find the hiring manager](https://warmada.com/job/fanduel-data-scientist-all-levels-1496eced-d5e2-4f0e-87cc-8f840781246e?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Zscaler](https://warmada.com/companies/zscaler?utm_source=github&utm_medium=list&utm_campaign=data) | Sr. Staff Machine Learning Engineer | Santa Clara, California, USA | Dec 10 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5292841007) · [Find the hiring manager](https://warmada.com/job/zscaler-sr-staff-machine-learning-engineer-6c13fc20-19cf-458b-b107-2b9400bb7058?utm_source=github&utm_medium=list&utm_campaign=data) |
-| [Salesforce](https://warmada.com/companies/salesforce?utm_source=github&utm_medium=list&utm_campaign=data) | Data Scientist - MTS | Washington - Bellevue | Dec 10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953) · [Find the hiring manager](https://warmada.com/job/salesforce-data-scientist-mts-374c08a8-f563-4e58-a77e-689da64d87ef?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Capital One](https://warmada.com/companies/capital-one?utm_source=github&utm_medium=list&utm_campaign=data) | Principal Associate, Data Scientist -Financial Services | Plano, TX | Dec 10 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Principal-Associate--Data-Scientist--Financial-Services_R999444-1) · [Find the hiring manager](https://warmada.com/job/capital-one-principal-associate-data-scientist-financial-services-7b7f36cb-ed25-4635-83e4-f7ced9b8729c?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Capital One](https://warmada.com/companies/capital-one?utm_source=github&utm_medium=list&utm_campaign=data) | Machine Learning Engineer 5 | San Jose, CA | Dec 10 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1) · [Find the hiring manager](https://warmada.com/job/capital-one-machine-learning-engineer-5-6279cdbb-12c2-4dce-960a-b75150f1016f?utm_source=github&utm_medium=list&utm_campaign=data) |
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=data) | Lead Analytics Engineer – Enterprise Data (Manufacturing and Supply Chain) | Foster City, CA | Dec 9 | [Apply](https://jobs.lever.co/zoox/a51588ec-48ef-4e12-8966-5dd37a808762) · [Find the hiring manager](https://warmada.com/job/zoox-lead-analytics-engineer-enterprise-data-manufacturing-and-supply-chain-e97a0245-9ec2-40d3-a3b7-2323a6478300?utm_source=github&utm_medium=list&utm_campaign=data) |
